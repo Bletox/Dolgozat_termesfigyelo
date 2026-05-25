@@ -32,6 +32,6 @@ A program kiszámolja:
 
 ## Készítette
 
-* Név: SAJÁT NÉV  
+* Név: Lengyel István
 * Csoport: SZOFT I/N
 * Dátum: 2026-05-24
